@@ -1,8 +1,10 @@
+
 # Проект: защищённая многофилиальная сеть с динамической маршрутизацией OSPF
 
 Схема: Layer 2 (физика и коммутация) и Layer 3 (адресация и туннели). Значения, которых нет на схеме (PSK, ключи, DNS и DHCP-серверы), введены отдельно и помечены как предлагаемые.
 
-
+<img width="1020" height="732" alt="layer2" src="https://github.com/user-attachments/assets/86a96bc5-cf72-4e0c-bb9d-0e3db1a4fdba" />
+<img width="1020" height="732" alt="layer3" src="https://github.com/user-attachments/assets/6f60c479-0fdf-4b17-806b-406163827a0c" />
 
 ---
 
