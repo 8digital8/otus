@@ -2,8 +2,10 @@
 
 Схема: Layer 2 (физика и коммутация) и Layer 3 (адресация и туннели). Значения, которых нет на схеме (PSK, ключи, DNS и DHCP-серверы), введены отдельно и помечены как предлагаемые.
 
-<img width="1031" height="744" alt="layer3-Layer 2" src="https://github.com/user-attachments/assets/61a50e69-7721-4f78-b764-90d2c0a2f77c" />
-
+Layer 2 (физика и коммутация)
+<img width="1169" height="827" alt="Layer2" src="https://github.com/user-attachments/assets/fd3f20d9-46b6-4e18-9656-eff12382d5c5" />
+Layer 3 (адресация и туннели)
+<img width="1068" height="769" alt="layer3" src="https://github.com/user-attachments/assets/d6130cce-d656-426c-b77d-a7fe72e54ef4" />
 
 ---
 
